@@ -1,0 +1,17 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+.idea/
+*.iml
+# 서명 키와 로그인 정보
+*.jks
+*.keystore
+*.p12
+keystore.properties
+cookies*.txt
+.env
+# 만든 앱
+*.apk
+*.aab
+dist/
